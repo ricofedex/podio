@@ -1,0 +1,9 @@
+{
+  "name": "podio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gioco di gruppo: ognuno scrive una domanda, tutti rispondono con primo, secondo e terzo.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
